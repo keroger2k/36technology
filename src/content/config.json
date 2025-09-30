@@ -1,0 +1,80 @@
+{
+  "business": {
+    "name": "36Technology",
+    "tagline": "Enterprise-Grade IT Solutions for Small Business",
+    "location": "Bloomington, IL",
+    "phone": "(309) 825-8257",
+    "email": "kyle.rogers@gmail.com",
+    "description": "Professional IT services and consulting for small businesses and residential customers in the Bloomington, IL area. Leveraging 20+ years of enterprise network engineering experience to deliver reliable, secure technology solutions."
+  },
+  "services": [
+    {
+      "category": "Core IT Services",
+      "icon": "network",
+      "items": [
+        "Network Setup & Management - Router/switch installation, WiFi deployment, network troubleshooting",
+        "Firewall & Security Solutions - Firewall configuration, security audits, vulnerability assessments",
+        "Cloud Services & Migration - AWS/cloud setup, Microsoft 365 migration, cloud backup solutions",
+        "Server Installation & Support - Windows/Linux server setup, Active Directory management",
+        "VPN Configuration - Remote access VPN, site-to-site VPN for multi-location businesses"
+      ]
+    },
+    {
+      "category": "Business Technology Support",
+      "icon": "support",
+      "items": [
+        "Network Monitoring & Maintenance - Proactive monitoring, performance optimization, uptime management",
+        "IT Infrastructure Planning - Network design, hardware recommendations, scalability planning",
+        "Cybersecurity Services - Security policy development, compliance assistance, threat protection",
+        "Backup & Disaster Recovery - Backup solutions, business continuity planning, data recovery",
+        "IT Consulting & Strategy - Technology roadmaps, vendor management, budget planning"
+      ]
+    },
+    {
+      "category": "Automation & Efficiency",
+      "icon": "automation",
+      "items": [
+        "Process Automation - Custom scripts to automate repetitive tasks, workflow improvements",
+        "Help Desk Support - Technical support, user training, troubleshooting",
+        "Software Development - Custom database solutions, reporting tools, business applications",
+        "Documentation Services - Network documentation, IT policy creation, procedure manuals"
+      ]
+    },
+    {
+      "category": "AI Services",
+      "icon": "ai",
+      "items": [
+        "AI Integration & Consulting - AI strategy, tool evaluation, implementation planning",
+        "Custom AI Solutions - AI-powered automation, chatbots, document processing",
+        "AI Training & Support - Staff training on AI tools, prompt engineering, best practices",
+        "Business Process AI Enhancement - Workflow optimization with AI, data analysis automation"
+      ]
+    }
+  ],
+  "about": {
+    "title": "Expert IT Solutions Built on Enterprise Experience",
+    "content": "With over 20 years of experience designing and managing critical network infrastructures for enterprise and government clients, 36Technology brings enterprise-grade expertise to small businesses and residential customers in Bloomington, IL.\n\nFrom leading multi-million dollar data center modernizations to architecting secure tactical networks, I've tackled complex IT challenges at scale. Now, I'm applying that same level of expertise to help local businesses leverage technology effectively—without the enterprise price tag.\n\nWhether you need a reliable network setup, cloud migration, cybersecurity improvements, or AI integration, you'll get solutions backed by real-world experience managing some of the most demanding IT environments."
+  },
+  "serviceOptions": {
+    "managedServices": {
+      "title": "Managed IT Services",
+      "description": "Monthly retainer plans with proactive monitoring, maintenance, and support",
+      "features": [
+        "24/7 network monitoring",
+        "Regular maintenance and updates",
+        "Priority support response",
+        "Monthly reporting and optimization"
+      ]
+    },
+    "projectBased": {
+      "title": "Project-Based Services",
+      "description": "One-time installations, migrations, upgrades, and consulting engagements",
+      "features": [
+        "Network setup and configuration",
+        "Cloud migrations",
+        "Security assessments",
+        "Custom development projects"
+      ]
+    }
+  }
+}
